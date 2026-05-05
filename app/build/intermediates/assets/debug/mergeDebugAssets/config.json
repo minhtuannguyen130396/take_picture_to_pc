@@ -1,0 +1,13 @@
+{
+  "captureIntervalMs": 2000,
+  "cameraId": "0",
+  "imageWidth": 4000,
+  "imageHeight": 3000,
+  "imageQuality": 90,
+  "focusMode": "continuous",
+  "meteringAreaSize": 150,
+  "maxImages": 60,
+  "focusPoints": [
+    { "x": 0.5, "y": 0.5, "weight": 1000 }
+  ]
+}

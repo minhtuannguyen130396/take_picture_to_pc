@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CapturePro</string>
+    <string name="btn_start">START</string>
+    <string name="btn_stop">STOP</string>
+    <string name="status_running">RUNNING</string>
+    <string name="status_stopped">STOPPED</string>
+    <string name="label_last_capture">Lần chụp gần nhất</string>
+    <string name="label_saved_count">Số ảnh đã lưu</string>
+    <string name="label_output_dir">Thư mục lưu</string>
+    <string name="label_adb_hint">adb pull %s ./output/</string>
+    <string name="permission_rationale">App cần quyền CAMERA để chụp ảnh nền.</string>
+</resources>

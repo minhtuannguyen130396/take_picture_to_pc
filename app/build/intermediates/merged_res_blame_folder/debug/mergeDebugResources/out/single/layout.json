@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "C:\\Users\\P14s\\.gradle\\daemon\\8.13\\com.example.capturepro.app-mergeDebugResources-23:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\P14s\\.gradle\\daemon\\8.13\\com.example.capturepro.app-main-26:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.capturepro.app-mergeDebugResources-23:/layout/activity_setup.xml",
+        "source": "com.example.capturepro.app-main-26:/layout/activity_setup.xml"
+    }
+]
